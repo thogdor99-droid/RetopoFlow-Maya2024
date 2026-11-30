@@ -32,7 +32,4 @@ Bạn có thể lưu đoạn Python vào Shelf để mở panel bằng một nú
 - Bấm **Retopo** để vẽ hoặc **Quad Draw** để chuyển chế độ. Tab **Draw** chứa hình stroke, U/V spans, bridge, đối xứng, projection và pinch.
 - Tab **Brushes** chứa Relax, Move, Tweak, Freeze Border, Backfaces và Lazy Brush.
 - Tab **Viewport** chứa Retopo Overlay, HUD, chỉnh màu và hộp thoại **RetopoFlow Wireframe Settings**.
-- **Hotkeys** mở cấu hình phím tắt. **About** hiển thị thông tin công cụ.
-
-
-RetopoFlow dùng lại bộ xử lý ZiRail 0.97 của VERTEXTURE từ bộ cài sẵn có. Hai tệp `.mll` gốc xử lý tạo và chỉnh topology. Tên lệnh, node Maya và tùy chọn của bộ xử lý gốc được giữ để tương thích với scene và cấu hình đã có.
+- **Hotkeys** mở cấu hình phím tắt. **About** hiển thị thông tin công cụ
