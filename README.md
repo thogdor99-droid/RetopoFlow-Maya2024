@@ -31,7 +31,7 @@ Bạn có thể lưu đoạn Python vào Shelf để mở panel bằng một nú
 ## Thao tác
 
 - Chọn mesh nguồn trong Maya, bấm **Use Selected Mesh**, rồi bật **Reference** nếu muốn khóa chọn mesh nguồn. Nếu Maya hỏi về Freeze Transforms, hãy xác nhận khi bạn muốn áp dụng thao tác đó lên mesh.
-- Bấm **Start Rail** để vẽ hoặc **Quad Draw** để chuyển chế độ. Tab **Draw** chứa hình stroke, U/V spans, bridge, đối xứng, projection và pinch.
+- Bấm **Retopo** để vẽ hoặc **Quad Draw** để chuyển chế độ. Tab **Draw** chứa hình stroke, U/V spans, bridge, đối xứng, projection và pinch.
 - Tab **Brushes** chứa Relax, Move, Tweak, Freeze Border, Backfaces và Lazy Brush.
 - Tab **Viewport** chứa Retopo Overlay, HUD, chỉnh màu và hộp thoại **RetopoFlow Wireframe Settings**.
 - **Hotkeys** mở cấu hình phím tắt. **About** hiển thị thông tin công cụ.
