@@ -99,7 +99,7 @@ def build_panel(backend):
 
             for widget, label in (
                 (self.pickSrcBtn, "Use Selected Mesh"), (self.refBox, "Reference"),
-                (self.ziRailLaunchBtn, "Start Rail"), (self.quadBtn, "Quad Draw"),
+                (self.ziRailLaunchBtn, "Retopo"), (self.quadBtn, "Quad Draw"),
                 (self.strokeBtn, "Stroke"), (self.lineBtn, "Line"),
                 (self.squareBtn, "Square"), (self.circleBtn, "Circle"),
                 (self.closeStrokeBtn, "Close Stroke"), (self.lockedPinchChk, "Pinch"),
